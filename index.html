@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#edf5ff">
+  <meta name="description" content="شمارشگر ضربه صوتی">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./style.css">
+  <title>شمارشگر ضربه صوتی</title>
+</head>
+<body>
+  <main class="app">
+    <header class="brand">
+      <div class="logo">RQ</div>
+      <div class="brand-caption">رضا قباسیاه</div>
+    </header>
+    <h1>شمارشگر ضربه صوتی</h1>
+    <section class="counter-card" aria-live="polite">
+      <div id="count" class="count">۰</div>
+      <div class="status"><span class="mic">●</span><span class="divider"></span><span id="statusText">آماده شمارش</span></div>
+    </section>
+    <button id="startBtn" class="primary"><span>▶</span> شروع شمارش</button>
+    <div class="controls">
+      <button id="resetBtn" class="secondary"><span>↻</span> صفر کردن</button>
+      <button id="stopBtn" class="secondary"><span>■</span> توقف</button>
+    </div>
+    <section class="sensitivity">
+      <div class="sensitivity-title">حساسیت تشخیص ضربه</div>
+      <div class="slider-row"><span>کم</span><input id="sensitivity" type="range" min="1" max="100" value="48"><span>زیاد</span></div>
+      <div id="sensitivityValue">حساسیت متوسط</div>
+    </section>
+    <p class="hint">برای شمارش، دسترسی میکروفون را تأیید کنید و گوشی را نزدیک منبع صدا قرار دهید.</p>
+    <footer><span>✉</span> Reza.Qabasiah@gmail.com</footer>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>
